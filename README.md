@@ -25,20 +25,6 @@
 
 ---
 
-## Featured Projects
-
-### [ImobiPrime](https://github.com/GuilhermeRiguitti/imobiprime) · [demo](https://centralimoveis.imobiprime.com.br/)
-Study project: multi-tenant SaaS for real estate agencies, deployed as a demo environment. Public site per tenant with custom domains (Vercel Domains API), admin panel with RBAC and Stripe subscription billing with idempotent webhook provisioning. pnpm/Turborepo monorepo — NestJS + Prisma + PostgreSQL (Supabase) API in Docker on Railway, Next.js admin & site on Vercel, Cloudflare R2, Resend, GitHub Actions CI/CD with e2e tenant-isolation tests. LGPD-ready (data subject requests, retention, anonymization).
-**In progress:** an MCP server so each agency can operate its admin panel straight from its own AI chat.
-
-### [Atlas ERP](https://github.com/GuilhermeRiguitti/atlas-erp)
-Multi-tenant fiscal mini-ERP monorepo (NestJS, Next.js, Prisma, MySQL, Docker) with NFS-e issuance through an extensible fiscal adapter.
-
-### [PokeDex Battle](https://github.com/GuilhermeRiguitti/poke-dex) · [live](https://poke-dex-rgt.vercel.app)
-Personal project since 2022 that grew from a paginated Pokédex into a multiplayer duel game: CQS, domain isolated from infrastructure, Next.js Server Components, simultaneous turns resolved with conditional writes and synced via Supabase Realtime — 100% serverless on Vercel.
-
----
-
 ## Tech Stack
 
 ### Languages
